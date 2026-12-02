@@ -1,12 +1,6 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:2B1725,50:54233F,100:C44578&fontColor=FFF0F5&animation=fadeIn" alt="Dark pink wave header"/>
 
-<br>
-<!-- ADA LOVELACE + APRESENTAÇÃO -->
-  <img src="ada-lovelace-card.svg" width="100%" alt="Ada Lovelace"/>
-
-<br>
-<br>
 
 <div align="center">
 
@@ -69,8 +63,19 @@ I enjoy exploring how technology works, solving challenges, and developing solut
 </div>
 
 ---
+<br>
 
-## ♡ Technologies & Tools
+<!-- ADA LOVELACE + APRESENTAÇÃO -->
+  <img src="ada-lovelace-card.svg" width="100%" alt="Ada Lovelace"/>
+
+<br>
+<br>
+<div align="center">
+  <sub>୨୧ ━━━━━━━ ✦ ♡ ✦ ━━━━━━━ ୨୧</sub>
+</div>
+
+
+## 💗 Technologies & Tools
 
 ### 🎀 Programming Languages
 
@@ -164,7 +169,6 @@ I'm continuously expanding my portfolio and improving my ability to build useful
 <div align="center">
 
   <img src="https://raw.githubusercontent.com/IarahSilva/IarahSilva/output/github-contribution-grid-snake-dark.svg" alt="Snake animation"/>
-
 
 </div>
 
