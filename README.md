@@ -1,53 +1,12 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:2B1725,50:54233F,100:C44578&fontColor=FFF0F5&animation=fadeIn" alt="Dark pink wave header"/>
 
-
+<br>
 <!-- ADA LOVELACE + APRESENTAÇÃO -->
-<table>
-  <tr>
-    <td width="25%" align="center">
-      <img
-        src="assets/ada-lovelace.png"
-        width="180"
-        alt="Ada Lovelace"
-      />
-      <br>
-      <sub><b>Ada Lovelace</b></sub>
-      <br>
-      <sub>The First Programmer ♡</sub>
-    </td>
+  <img src="ada-lovelace-card.svg" width="100%" alt="Ada Lovelace"/>
 
-   <td width="75%" align="center">
-      <h1 style="color:#FF69B4;">
-        Hello, I'm Iara! ♡
-      </h1>
-
-   <h3>
-        Computer Science & Technology
-      </h3>
-
-  <p>
-        Building dreams, one line of code at a time.
-      </p>
-
-   <p>
-        💗 Passionate about Technology
-        <br>
-        ⚡ Always Learning and Building
-        <br>
-        🌸 Exploring the world of programming
-      </p>
-    </td>
-  </tr>
-</table>
-
-
-
-
-
-
-
-
+<br>
+<br>
 
 <div align="center">
 
