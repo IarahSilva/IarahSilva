@@ -1,6 +1,54 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:2B1725,50:54233F,100:C44578&fontColor=FFF0F5&animation=fadeIn" alt="Dark pink wave header"/>
 
+
+<!-- ADA LOVELACE + APRESENTAÇÃO -->
+<table>
+  <tr>
+    <td width="25%" align="center">
+      <img
+        src="assets/ada-lovelace.png"
+        width="180"
+        alt="Ada Lovelace"
+      />
+      <br>
+      <sub><b>Ada Lovelace</b></sub>
+      <br>
+      <sub>The First Programmer ♡</sub>
+    </td>
+
+   <td width="75%" align="center">
+      <h1 style="color:#FF69B4;">
+        Hello, I'm Iara! ♡
+      </h1>
+
+   <h3>
+        Computer Science & Technology
+      </h3>
+
+  <p>
+        Building dreams, one line of code at a time.
+      </p>
+
+   <p>
+        💗 Passionate about Technology
+        <br>
+        ⚡ Always Learning and Building
+        <br>
+        🌸 Exploring the world of programming
+      </p>
+    </td>
+  </tr>
+</table>
+
+
+
+
+
+
+
+
+
 <div align="center">
 
   <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/versions/generation-v/black-white/animated/25.gif" width="110" alt="Pikachu animado"/>
@@ -123,40 +171,27 @@ I'm continuously expanding my portfolio and improving my ability to build useful
 ---
 
 ## 🎀 GitHub Stats
-
+<br>
 <div align="center">
-
-<img
-  height="165"
-  src="https://github-stats-extended.vercel.app/api?username=IarahSilva&show_icons=true&rank_icon=github&title_color=E879A9&icon_color=C44578&text_color=E8C7D6&bg_color=2B1725&hide_border=true"
-  alt="Estatísticas do GitHub da Iara"
-/>
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=IarahSilva&show_icons=true&rank_icon=github&title_color=E879A9&icon_color=C44578&text_color=E8C7D6&bg_color=2B1725&hide_border=true"
+    height="180"
+    alt="GitHub Stats"
+  />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=IarahSilva&show_icons=true&rank_icon=github&title_color=E879A9&icon_color=C44578&text_color=E8C7D6&bg_color=2B1725&hide_border=true"
+    height="180"
+    alt="Most Used Languages"
+  />
 
 <br>
-
- <h2 align="left">💗
-  Principais Linguagens
-</h2>
-
+<br>
 <div align="center">
-  
-  <img
-    src="https://ghstats.dev/api/langs?username=IarahSilva&layout=donut&theme=sakura&max_langs=8&bg=2B1725&text=E8C7D6&title_color=E879A9&border_color=6C2BD9&hide_border=false"
-    height="165"
-    alt="Linguagens de programação em gráfico de rosca"
-  />
-
-  <img
-    src="https://ghstats.dev/api/langs?username=IarahSilva&layout=bar&theme=sakura&max_langs=8&bg=2B1725&text=E8C7D6&title_color=E879A9&border_color=6C2BD9&hide_border=false"
-    height="165"
-    alt="Linguagens de programação em barras"
-  />
-
+  <sub>♡ ⋆｡°✩ ୨୧ ✩°｡⋆ ♡</sub>
 </div>
-
 <br>
-
-  <img width="90%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IarahSilva&theme=github_dark" alt="Profile Summary"/>
+<br>
+  <img width="80%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=IarahSilva&show_icons=true&rank_icon=github&title_color=E879A9&icon_color=C44578&text_color=E8C7D6&bg_color=2B1725&hide_border=true" alt="Profile Summary"/>
 
 </div>
 
