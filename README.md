@@ -14,7 +14,7 @@
 
   <p>૮₍ ˶ᵔ ᵕ ᵔ˶ ₎ა</p>
 
-  <p><i>୨୧ building dreams, one line of code at a time ୨୧</i></p>
+  <p><i> ♡ building dreams, one line of code at a time ♡ </i></p>
 
   <p>
     <sub>♡ &nbsp; ✦ &nbsp; ୨୧ &nbsp; ✧ &nbsp; ♡</sub>
@@ -42,7 +42,7 @@
 
 ---
 
-## ୨୧ About Me
+## 🎀 About Me
 
 <img align="right" width="150" src="https://github.com/user-attachments/assets/3706a252-5760-4d99-bad3-710cb0fcb721" alt="Iara's profile picture"/>
 
